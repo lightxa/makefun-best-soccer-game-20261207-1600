@@ -1,0 +1,47 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #0b1520;
+  color: #f2f2f2;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+main {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 18px 16px 28px;
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 4px;
+  font-size: 26px;
+  letter-spacing: 0.4px;
+}
+
+.sub {
+  margin: 0 0 14px;
+  color: #9fb3c8;
+  font-size: 14px;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  max-width: 1280px;
+  height: auto;
+  margin: 0 auto;
+  border: 1px solid #2a3b4d;
+  border-radius: 6px;
+  background: #1d2b3a;
+  cursor: crosshair;
+}
+
+.help {
+  margin: 12px auto 0;
+  max-width: 900px;
+  color: #9fb3c8;
+  font-size: 13px;
+  line-height: 1.5;
+}
